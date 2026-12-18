@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>實拍寫真｜西澳 7 天 6 夜冬季自助遊手札｜Daniel Website</title>
+  <!-- 網站圖示 Favicon -->
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+</head>
+<body class="selection:bg-coralSoft selection:text-coral">
+
+  <header class="sticky top-0 z-50 bg-canvas/90 backdrop-blur-md border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-20 h-8 rounded-lg bg-ink text-white flex items-center justify-center font-mono font-bold text-xs tracking-tighter group-hover:bg-coral transition-colors">
+          DANIEL
+        </div>
+        <div class="flex items-baseline gap-2.5">
+          <span class="font-bold text-base tracking-wide text-ink">西澳自助遊手札</span>
+          <span class="hidden sm:inline-block font-mono text-[11px] text-inkMuted uppercase tracking-widest border-l border-hairline pl-2.5">
+            WEST COAST · 7D6N
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-1">
+        <a href="map.html" class="px-3 py-1.5 rounded-lg text-xs font-medium text-inkSecondary hover:text-ink hover:bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°01</span>路線與行程
+        </a>
+        <a href="gallery.html" class="px-3 py-1.5 rounded-lg text-xs font-medium text-inkSecondary hover:text-ink hover:bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°02</span>實拍寫真
+        </a>
+        <a href="stays.html" class="px-3 py-1.5 rounded-lg text-xs font-medium text-inkSecondary hover:text-ink hover:bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°03</span>食宿指南
+        </a>
+        <a href="checklist.html" class="px-3 py-1.5 rounded-lg text-xs font-medium text-inkSecondary hover:text-ink hover:bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°04</span>採購清單
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-2 md:hidden">
+        <button id="mobile-menu-btn" aria-label="開啟導覽選單" class="p-2 rounded-lg border border-hairline bg-surface text-ink hover:bg-surfaceMuted">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-surface border-b border-hairline px-4 py-3 space-y-1">
+      <a href="map.html" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-surfaceMuted">
+        <span>路線與行程</span>
+        <span class="font-mono text-xs text-coral">N°01</span>
+      </a>
+      <a href="gallery.html" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-surfaceMuted">
+        <span>實拍寫真</span>
+        <span class="font-mono text-xs text-coral">N°02</span>
+      </a>
+      <a href="stays.html" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-surfaceMuted">
+        <span>食宿指南</span>
+        <span class="font-mono text-xs text-coral">N°03</span>
+      </a>
+      <a href="checklist.html" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-surfaceMuted">
+        <span>採購清單</span>
+        <span class="font-mono text-xs text-coral">N°04</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section id="photo-gallery" class="py-14 sm:py-20 border-b border-hairline scroll-mt-16 bg-dot-matrix">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <div class="font-mono text-xs font-bold text-coral uppercase tracking-widest mb-2">
+              N°02 · FIELD PHOTOGRAPHY ARCHIVE
+            </div>
+            <h2 class="font-editorial-display text-2xl sm:text-4xl font-bold text-ink tracking-wide leading-snug">
+              西澳冬季自助遊實拍
+            </h2>
+          </div>
+
+          <div class="flex flex-col items-start md:items-end gap-3.5 max-w-md">
+            <p class="text-sm text-inkSecondary md:text-right leading-relaxed">
+              完整收錄 2026 年 7 月從荒野峽谷、夕陽營地到伯斯天鵝河與羅特尼斯島的 14 張親手實拍，點擊愛心可累積喜歡次數，或點擊任一張開啟全螢幕高清燈箱。
+            </p>
+            <!-- 新增：明顯快捷按鈕，點擊平滑捲動至下方明信片生成器 -->
+            <a href="#postcard-maker" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-coral hover:bg-ink text-white text-xs sm:text-sm font-bold tracking-wide shadow-md hover:-translate-y-0.5 transition-all">
+              <span>我要製作專屬明信片</span>
+              <span class="font-mono">↓</span>
+            </a>
+          </div>
+        </div>
+
+        <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- 西澳旅途電子明信片生成器 -->
+    <section id="postcard-maker" class="py-14 sm:py-20 border-b border-hairline bg-canvas scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <div class="font-mono text-xs font-bold text-coral uppercase tracking-widest mb-2">
+              SOUVENIR · POSTCARD STUDIO
+            </div>
+            <h2 class="font-editorial-display text-2xl sm:text-3xl font-bold text-ink tracking-wide leading-snug">
+              製作專屬西澳電子明信片
+            </h2>
+          </div>
+          <p class="text-sm text-inkSecondary max-w-md leading-relaxed">
+            挑選一張你最喜歡的西澳風景，寫下此刻的心情或祝福，即時生成一張帶有旅行郵戳與日期編號的紀念明信片。
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- 左側：即時 Canvas 預覽區 -->
+          <div class="lg:col-span-7 bg-surface border border-hairline rounded-3xl p-4 sm:p-8 shadow-editorial flex flex-col items-center justify-center">
+            <div class="w-full flex items-center justify-between text-[11px] font-mono text-inkMuted mb-3 px-1">
+              <span>LIVE PREVIEW · 1200 × 850 PX</span>
+              <span class="text-coral">● READY TO PRINT</span>
+            </div>
+            
+            <!-- 實際繪製明信片的畫布 -->
+            <div class="w-full overflow-hidden rounded-xl border border-hairline shadow-lg bg-surfaceMuted">
+              <canvas id="postcard-canvas" width="1200" height="850" class="w-full h-auto block"></canvas>
+            </div>
+          </div>
+
+          <!-- 右側：客製化控制面板 -->
+          <div class="lg:col-span-5 bg-surface border border-hairline rounded-3xl p-6 sm:p-8 shadow-editorial space-y-5">
+            <!-- 1. 選擇風景照片 -->
+            <div>
+              <label for="pc-photo-select" class="block font-mono text-xs font-bold text-ink uppercase tracking-wider mb-2">
+                01. 選擇風景實拍
+              </label>
+              <select id="pc-photo-select" class="w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-canvas text-sm text-ink font-medium focus:outline-none focus:border-coral transition-colors"></select>
+            </div>
+
+            <!-- 2. 選擇版型與紙張色調 -->
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block font-mono text-xs font-bold text-ink uppercase tracking-wider mb-2">
+                  02. 排版風格
+                </label>
+                <div class="grid grid-cols-2 gap-1.5 p-1 rounded-xl bg-canvas border border-hairline">
+                  <button type="button" data-style="editorial" class="pc-style-btn py-1.5 rounded-lg text-xs font-bold bg-ink text-white transition-colors cursor-pointer">
+                    手札風
+                  </button>
+                  <button type="button" data-style="polaroid" class="pc-style-btn py-1.5 rounded-lg text-xs font-bold text-inkSecondary hover:text-ink transition-colors cursor-pointer">
+                    拍立得
+                  </button>
+                </div>
+              </div>
+
+              <div>
+                <label class="block font-mono text-xs font-bold text-ink uppercase tracking-wider mb-2">
+                  03. 紙張質感
+                </label>
+                <div class="grid grid-cols-2 gap-1.5 p-1 rounded-xl bg-canvas border border-hairline">
+                  <button type="button" data-paper="warm" class="pc-paper-btn py-1.5 rounded-lg text-xs font-bold bg-ink text-white transition-colors cursor-pointer">
+                    溫潤米白
+                  </button>
+                  <button type="button" data-paper="dark" class="pc-paper-btn py-1.5 rounded-lg text-xs font-bold text-inkSecondary hover:text-ink transition-colors cursor-pointer">
+                    暗夜典藏
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. 輸入祝福短語 -->
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <label for="pc-message" class="font-mono text-xs font-bold text-ink uppercase tracking-wider">
+                  04. 寫下旅途短語（最多 45 字）
+                </label>
+                <span id="pc-char-count" class="font-mono text-[11px] text-inkMuted">21 / 45</span>
+              </div>
+              <textarea id="pc-message" rows="2" maxlength="45" placeholder="輸入你想說的話..." class="w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-canvas text-sm text-ink leading-relaxed focus:outline-none focus:border-coral transition-colors resize-none">在印度洋的冬日暖陽下，把這片風景寄給你。</textarea>
+            </div>
+
+            <!-- 4. 寄件人署名 -->
+            <div>
+              <label for="pc-sender" class="block font-mono text-xs font-bold text-ink uppercase tracking-wider mb-2">
+                05. 旅人署名 FROM
+              </label>
+              <input id="pc-sender" type="text" maxlength="20" value="DANIEL · 2026 WINTER" class="w-full px-3.5 py-2.5 rounded-xl border border-hairline bg-canvas text-sm font-mono text-ink focus:outline-none focus:border-coral transition-colors" />
+            </div>
+
+            <!-- 5. 下載按鈕 -->
+            <div class="pt-2">
+              <button id="pc-download-btn" type="button" class="w-full py-3.5 px-6 rounded-xl bg-coral hover:bg-ink text-white font-bold text-sm tracking-wide shadow-md transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                <span>下載高畫質電子明信片 (PNG)</span>
+                <span class="font-mono">↓</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="border-t border-hairline bg-canvas" aria-label="頁面導覽">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex items-center justify-between gap-4">
+        <a href="map.html" class="group inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-hairline bg-surface text-sm font-bold text-ink hover:border-coral hover:text-coral transition-colors">
+          <span class="font-mono">←</span><span>路線與行程</span>
+        </a>
+        <a href="stays.html" class="group inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-hairline bg-surface text-sm font-bold text-ink hover:border-coral hover:text-coral transition-colors">
+          <span>食宿指南</span><span class="font-mono">→</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <div id="photo-lightbox" class="fixed inset-0 z-50 hidden bg-ink/90 backdrop-blur-md flex items-center justify-center p-4 sm:p-8">
+    <button id="lightbox-close" aria-label="關閉照片檢視" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-white/15 hover:bg-coral text-white flex items-center justify-center font-mono text-lg transition-colors cursor-pointer">
+      ✕
+    </button>
+    <button id="lightbox-prev" aria-label="上一張照片" class="absolute left-4 sm:left-8 w-11 h-11 rounded-full bg-white/15 hover:bg-white/30 text-white flex items-center justify-center font-mono text-lg transition-colors cursor-pointer">
+      ←
+    </button>
+    <button id="lightbox-next" aria-label="下一張照片" class="absolute right-4 sm:right-8 w-11 h-11 rounded-full bg-white/15 hover:bg-white/30 text-white flex items-center justify-center font-mono text-lg transition-colors cursor-pointer">
+      →
+    </button>
+
+    <div class="max-w-4xl w-full flex flex-col items-center">
+      <div class="relative rounded-2xl overflow-hidden border border-white/15 shadow-2xl bg-black">
+        <img id="lightbox-img" src="" alt="西澳實拍放大檢視" class="max-h-[70vh] w-auto object-contain mx-auto" />
+      </div>
+      <div class="mt-4 text-center text-white flex flex-col items-center">
+        <div id="lightbox-meta" class="font-mono text-xs text-coral uppercase tracking-widest">DAY 01 · 2026.07.04</div>
+        <h4 id="lightbox-title" class="font-editorial-display text-lg sm:text-xl font-bold mt-1 tracking-wide">尖峰石陣 The Pinnacles Desert</h4>
+        <p id="lightbox-desc" class="text-xs sm:text-sm text-white/75 mt-1 max-w-xl">午後陽光斜射下的古老石灰岩柱群</p>
+
+        <div class="mt-3.5 flex flex-wrap items-center justify-center gap-2.5">
+          <button id="lightbox-like-btn" type="button" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white/15 hover:bg-white/25 border border-white/25 text-white text-xs font-mono font-bold transition-all cursor-pointer active:scale-90 select-none">
+            <span id="lightbox-like-icon">♡</span>
+            <span id="lightbox-like-text">0</span>
+          </button>
+
+          <button id="lightbox-fb-btn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-[#1877F2] border border-white/20 text-white text-xs font-mono font-semibold transition-colors cursor-pointer">
+            <span>Facebook</span>
+          </button>
+
+          <button id="lightbox-ig-btn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/10 hover:bg-gradient-to-r hover:from-[#F58529] hover:via-[#DD2A7B] hover:to-[#8134AF] border border-white/20 text-white text-xs font-mono font-semibold transition-all cursor-pointer">
+            <span>Instagram</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="share-toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] hidden px-4 py-2.5 rounded-full bg-ink text-white border border-white/15 shadow-xl font-mono text-xs tracking-wide">
+    已複製照片資訊與連結，開啟 Instagram 即可貼上分享！
+  </div>
+
+  <footer class="bg-ink text-canvas py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8A8882]">
+      <div class="flex items-center gap-2.5">
+        <span class="font-mono font-bold text-white">DANIEL · 7D6N ATLAS</span>
+        <span>— 西澳冬季旅行手札</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <p class="font-mono text-[11px]">CRAFTED FOR WESTERN AUSTRALIA WINTER ROAD TRIP 🦘</p>
+        <a href="#top" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#1F1F1D] border border-[#32322F] text-white font-bold text-xs hover:bg-coral hover:border-coral transition-colors">
+          <span>TOP</span>
+          <span class="font-mono">↑</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/data/photos.js"></script>
+  <script src="js/lightbox.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/postcard.js"></script>
+</body>
+</html>

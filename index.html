@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>西澳 7 天 6 夜冬季自助遊手札｜Daniel Website</title>
+  <!-- 網站圖示 Favicon -->
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <!-- Tailwind CSS（CDN）＋ 設定檔 -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <!-- 樣式 -->
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+</head>
+<body class="selection:bg-coralSoft selection:text-coral">
+
+  <!-- 1. Wandria 風格極簡頂部導覽列 -->
+  <header class="sticky top-0 z-50 bg-canvas/90 backdrop-blur-md border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- 品牌識別 -->
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-20 h-8 rounded-lg bg-ink text-white flex items-center justify-center font-mono font-bold text-xs tracking-tighter group-hover:bg-coral transition-colors">
+          DANIEL
+        </div>
+        <div class="flex items-baseline gap-2.5">
+          <span class="font-bold text-base tracking-wide text-ink">西澳自助遊手札</span>
+          <span class="hidden sm:inline-block font-mono text-[11px] text-inkMuted uppercase tracking-widest border-l border-hairline pl-2.5">
+            WEST COAST · 7D6N
+          </span>
+        </div>
+      </a>
+
+      <!-- 桌機版編號章節導覽 -->
+      <nav class="hidden md:flex items-center gap-1">
+        <a href="map.html" class="px-3 py-1.5 rounded-lg text-xs font-medium text-inkSecondary hover:text-ink hover:bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°01</span>路線與行程
+        </a>
+        <a href="gallery.html" class="px-3 py-1.5 rounded-lg text-xs font-medium text-inkSecondary hover:text-ink hover:bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°02</span>實拍寫真
+        </a>
+        <a href="stays.html" class="px-3 py-1.5 rounded-lg text-xs font-medium text-inkSecondary hover:text-ink hover:bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°03</span>食宿指南
+        </a>
+        <a href="checklist.html" class="px-3 py-1.5 rounded-lg text-xs font-medium text-inkSecondary hover:text-ink hover:bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°04</span>採購清單
+        </a>
+      </nav>
+
+      <!-- 手機選單按鈕 -->
+      <div class="flex items-center gap-2 md:hidden">
+        <button id="mobile-menu-btn" aria-label="開啟導覽選單" class="p-2 rounded-lg border border-hairline bg-surface text-ink hover:bg-surfaceMuted">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- 手機版下拉導覽 -->
+    <div id="mobile-menu" class="hidden md:hidden bg-surface border-b border-hairline px-4 py-3 space-y-1">
+      <a href="map.html" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-surfaceMuted">
+        <span>路線與行程</span>
+        <span class="font-mono text-xs text-coral">N°01</span>
+      </a>
+      <a href="gallery.html" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-surfaceMuted">
+        <span>實拍寫真</span>
+        <span class="font-mono text-xs text-coral">N°02</span>
+      </a>
+      <a href="stays.html" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-surfaceMuted">
+        <span>食宿指南</span>
+        <span class="font-mono text-xs text-coral">N°03</span>
+      </a>
+      <a href="checklist.html" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-surfaceMuted">
+        <span>採購清單</span>
+        <span class="font-mono text-xs text-coral">N°04</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 2. Hero Editorial Section -->
+    <section class="relative pt-12 pb-14 sm:pt-20 sm:pb-20 border-b border-hairline overflow-hidden bg-ink">
+      <div id="hero-bg-slideshow" class="absolute inset-0 z-0 pointer-events-none">
+        <img src="images/20260709_123801.jpg" class="hero-slide active" alt="羅特尼斯島碧海白沙與木棧道" onerror="this.style.display='none'" />
+        <img src="images/20260708_125721.jpg" class="hero-slide" alt="伯斯天鵝河與城市天際線" onerror="this.style.display='none'" />
+        <img src="images/20260705_150013.jpg" class="hero-slide" alt="卡爾巴里自然橋海岸斷崖" onerror="this.style.display='none'" />
+        <img src="images/20260706_100623.jpg" class="hero-slide" alt="卡爾巴里天空步道峽谷" onerror="this.style.display='none'" />
+        <img src="images/20260707_170907.jpg" class="hero-slide" alt="夕陽營地與桉樹剪影" onerror="this.style.display='none'" />
+        <img src="images/20260705_134200.jpg" class="hero-slide" alt="夢幻粉紅湖" onerror="this.style.display='none'" />
+        <img src="images/20260704_122326.jpg" class="hero-slide" alt="尖峰石陣" onerror="this.style.display='none'" />
+        <div class="absolute inset-0 hero-clarity-scrim"></div>
+        <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-ink/60 to-transparent"></div>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-8">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-black/45 backdrop-blur-md border border-white/20 text-[11px] font-mono font-semibold text-white uppercase tracking-wider">
+              <span class="w-1.5 h-1.5 rounded-full bg-coral"></span>
+              WESTERN AUSTRALIA · CORAL COAST
+            </span>
+            <span class="inline-flex items-center px-3 py-1 rounded-full bg-black/35 backdrop-blur-md border border-white/15 text-[11px] font-mono font-medium text-white/90 uppercase tracking-wider">
+              7 DAYS 6 NIGHTS · WINTER EDITION
+            </span>
+          </div>
+
+          <div class="inline-flex items-center gap-3 px-3.5 py-1.5 rounded-full bg-black/55 backdrop-blur-md border border-white/20 text-[11px] font-mono text-white shadow-lg">
+            <span class="inline-flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-coral animate-pulse"></span>
+              <span id="hero-slide-caption">VIEW: 羅特尼斯島碧海白沙與木棧道</span>
+            </span>
+            <div id="hero-slide-dots" class="flex items-center gap-1.5 pl-2 border-l border-white/20"></div>
+          </div>
+        </div>
+
+        <div class="max-w-3xl">
+          <div class="font-serif italic text-sm sm:text-base text-amber-200/90 tracking-widest mb-2.5 drop-shadow">
+            Chasing the Winter Sun along the Indian Ocean —
+          </div>
+          <h1 class="font-editorial-display text-3xl sm:text-5xl lg:text-[54px] font-bold text-white tracking-wider leading-[1.28]">
+            <span class="hero-title-line-1">追逐印度洋的冬日暖陽：</span><br />
+            <span class="hero-title-line-2 mt-1">
+              <span class="hero-title-highlight">西澳 7 天 6 夜</span>自助遊手札
+            </span>
+          </h1>
+          <p class="hero-subtitle-reveal mt-5 text-base sm:text-lg text-white/95 font-normal tracking-wide leading-relaxed max-w-xl drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)]">
+            從外星地貌般的尖峰石陣、陽光下閃耀的夢幻粉紅湖，到卡爾巴里壯麗紅岩峽谷與羅特尼斯島的碧海白沙。一份結合互動插畫路線圖與旅途實拍的數位旅行檔案。
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-12 sm:mt-16">
+          <div class="bg-surface/95 backdrop-blur-md border border-white/60 rounded-2xl p-5 shadow-editorial">
+            <div class="flex items-center justify-between text-xs font-mono text-inkMuted uppercase tracking-wider">
+              <span>WINTER CLIMATE</span>
+              <span>🌦️</span>
+            </div>
+            <div class="mt-2 font-mono text-xl sm:text-2xl font-bold text-ink">8°C — 18°C</div>
+            <p class="mt-1.5 text-xs text-inkSecondary leading-relaxed">
+              7 月冬季為雨季且海邊風大，午後陽光柔和適合拍攝長影大片。
+            </p>
+          </div>
+
+          <div class="bg-surface/95 backdrop-blur-md border border-white/60 rounded-2xl p-5 shadow-editorial">
+            <div class="flex items-center justify-between text-xs font-mono text-inkMuted uppercase tracking-wider">
+              <span>DRESS CODE</span>
+              <span>🧥</span>
+            </div>
+            <div class="mt-2 text-lg sm:text-xl font-bold text-ink tracking-wide">洋蔥式防風穿搭</div>
+            <p class="mt-1.5 text-xs text-inkSecondary leading-relaxed">
+              內層發熱衣 + 中層輕羽絨或毛衣 + 外層防風防水外套最實穿。
+            </p>
+          </div>
+
+          <div class="bg-surface/95 backdrop-blur-md border border-white/60 rounded-2xl p-5 shadow-editorial">
+            <div class="flex items-center justify-between text-xs font-mono text-inkMuted uppercase tracking-wider">
+              <span>ROUTE & PACE</span>
+              <span>🗺️</span>
+            </div>
+            <div class="mt-2 font-mono text-xl sm:text-2xl font-bold text-ink">~1,150 KM · 12 站</div>
+            <p class="mt-1.5 text-xs text-inkSecondary leading-relaxed">
+              前 4 天北上自駕探索峽谷與粉紅湖，後 3 天伯斯市區與離島漫遊。
+            </p>
+          </div>
+
+          <div class="bg-surface/95 backdrop-blur-md border border-white/60 rounded-2xl p-5 shadow-editorial">
+            <div class="flex items-center justify-between text-xs font-mono text-inkMuted uppercase tracking-wider">
+              <span>TRANSIT PAY</span>
+              <span>💳</span>
+            </div>
+            <div class="mt-2 text-lg sm:text-xl font-bold text-ink tracking-wide">感應式刷卡通行</div>
+            <p class="mt-1.5 text-xs text-inkSecondary leading-relaxed">
+              伯斯公車與火車直接刷 Visa / Mastercard 或 Apple Pay，免買交通卡。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 旅人前言 / 旅程檔案卡 -->
+    <section class="pt-12 sm:pt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-surface border border-hairline rounded-3xl p-6 sm:p-10 shadow-editorial relative overflow-hidden">
+          <div class="hidden sm:flex items-center gap-2 absolute top-8 right-8 px-3 py-1 rounded-full border border-hairline bg-canvas font-mono text-[11px] text-inkMuted tracking-widest">
+            <span>PERTH</span>
+            <span class="text-coral">⇄</span>
+            <span>KALBARRI</span>
+          </div>
+
+          <div class="max-w-3xl">
+            <div class="font-mono text-xs font-bold text-coral uppercase tracking-widest mb-2">
+              PREFACE · 2026.07.04 — 07.10
+            </div>
+            <h2 class="font-editorial-display text-xl sm:text-2xl font-bold text-ink tracking-wide leading-snug">
+              寫在出發與歸來之後：一趟向北追光的冬季公路旅行
+            </h2>
+            <p class="mt-3.5 text-sm sm:text-[15px] text-inkSecondary leading-relaxed">
+              這是一份為期 7 天 6 夜的西澳海岸線旅行紀錄。我們開著休旅車沿著印度洋一路北上，在傍晚五點前躲避野生袋鼠、在公寓廚房裡煮著熱騰騰的晚餐，也見證了陽光灑在粉紅湖與紅岩峽谷上的震撼。把沿途的路線、食宿與親手拍下的風景整理在這裡，留給自己回味，也分享給準備出發的你。
+            </p>
+
+            <div class="mt-6 pt-5 border-t border-hairline flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-mono text-inkSecondary">
+              <div class="flex items-center gap-1.5">
+                <span class="text-coral font-bold">DATE</span>
+                <span>2026 年 7 月（南半球冬季）</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <span class="text-coral font-bold">STYLE</span>
+                <span>自駕休旅車公路遊 + 伯斯市區離島</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <span class="text-coral font-bold">ARCHIVE</span>
+                <span>12 個地標 · 14 張實拍 · 4 間精選住宿</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 各頁面入口（精簡為 4 大章節） -->
+    <section id="contents" class="pt-10 pb-16 sm:pt-14 sm:pb-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="font-mono text-xs font-bold text-coral uppercase tracking-widest mb-2">CONTENTS</div>
+        <h2 class="font-editorial-display text-2xl sm:text-3xl font-bold text-ink tracking-wide mb-8">手札目錄</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <a href="map.html" class="group block bg-surface border border-hairline rounded-2xl p-6 shadow-editorial hover:border-coral/50 hover:-translate-y-0.5 transition-all">
+            <div class="font-mono text-xs font-bold text-coral tracking-widest">N°01</div>
+            <h3 class="mt-2 font-bold text-base text-ink tracking-wide group-hover:text-coral transition-colors">互動路線與每日行程</h3>
+            <p class="mt-1.5 text-xs text-inkSecondary leading-relaxed">12 個景點插畫地圖與 Day 1–7 逐日時刻表雙向連動。</p>
+            <div class="mt-4 font-mono text-[11px] text-ink font-semibold">前往 →</div>
+          </a>
+          <a href="gallery.html" class="group block bg-surface border border-hairline rounded-2xl p-6 shadow-editorial hover:border-coral/50 hover:-translate-y-0.5 transition-all">
+            <div class="font-mono text-xs font-bold text-coral tracking-widest">N°02</div>
+            <h3 class="mt-2 font-bold text-base text-ink tracking-wide group-hover:text-coral transition-colors">旅途實拍寫真集</h3>
+            <p class="mt-1.5 text-xs text-inkSecondary leading-relaxed">14 張西澳實拍照片，支援連點愛心計數、社群分享與全螢幕燈箱。</p>
+            <div class="mt-4 font-mono text-[11px] text-ink font-semibold">前往 →</div>
+          </a>
+          <a href="stays.html" class="group block bg-surface border border-hairline rounded-2xl p-6 shadow-editorial hover:border-coral/50 hover:-translate-y-0.5 transition-all">
+            <div class="font-mono text-xs font-bold text-coral tracking-widest">N°03</div>
+            <h3 class="mt-2 font-bold text-base text-ink tracking-wide group-hover:text-coral transition-colors">精選食宿與設備</h3>
+            <p class="mt-1.5 text-xs text-inkSecondary leading-relaxed">各晚公寓式住宿、廚房設備與在地餐廳推薦整理。</p>
+            <div class="mt-4 font-mono text-[11px] text-ink font-semibold">前往 →</div>
+          </a>
+          <a href="checklist.html" class="group block bg-surface border border-hairline rounded-2xl p-6 shadow-editorial hover:border-coral/50 hover:-translate-y-0.5 transition-all">
+            <div class="font-mono text-xs font-bold text-coral tracking-widest">N°04</div>
+            <h3 class="mt-2 font-bold text-base text-ink tracking-wide group-hover:text-coral transition-colors">超市與伴手禮採購清單</h3>
+            <p class="mt-1.5 text-xs text-inkSecondary leading-relaxed">可勾選、複製自己的採購清單 Check-list。</p>
+            <div class="mt-4 font-mono text-[11px] text-ink font-semibold">前往 →</div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. 簡潔品牌頁尾 -->
+  <footer class="bg-ink text-canvas py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8A8882]">
+      <div class="flex items-center gap-2.5">
+        <span class="font-mono font-bold text-white">DANIEL · 7D6N ATLAS</span>
+        <span>— 西澳冬季旅行手札</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <p class="font-mono text-[11px]">CRAFTED FOR WESTERN AUSTRALIA WINTER ROAD TRIP 🦘</p>
+        <a href="#top" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#1F1F1D] border border-[#32322F] text-white font-bold text-xs hover:bg-coral hover:border-coral transition-colors">
+          <span>TOP</span>
+          <span class="font-mono">↑</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/common.js"></script>
+  <script src="js/hero.js"></script>
+</body>
+</html>

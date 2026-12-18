@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>食宿指南｜西澳 7 天 6 夜冬季自助遊手札｜Daniel Website</title>
+  <!-- 網站圖示 Favicon -->
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+</head>
+<body class="selection:bg-coralSoft selection:text-coral">
+
+  <header class="sticky top-0 z-50 bg-canvas/90 backdrop-blur-md border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-20 h-8 rounded-lg bg-ink text-white flex items-center justify-center font-mono font-bold text-xs tracking-tighter group-hover:bg-coral transition-colors">
+          DANIEL
+        </div>
+        <div class="flex items-baseline gap-2.5">
+          <span class="font-bold text-base tracking-wide text-ink">西澳自助遊手札</span>
+          <span class="hidden sm:inline-block font-mono text-[11px] text-inkMuted uppercase tracking-widest border-l border-hairline pl-2.5">
+            WEST COAST · 7D6N
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-1">
+        <a href="map.html" class="px-3 py-1.5 rounded-lg text-xs font-medium text-inkSecondary hover:text-ink hover:bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°01</span>路線與行程
+        </a>
+        <a href="gallery.html" class="px-3 py-1.5 rounded-lg text-xs font-medium text-inkSecondary hover:text-ink hover:bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°02</span>實拍寫真
+        </a>
+        <!-- 當前頁面高亮提示 -->
+        <a href="stays.html" aria-current="page" class="px-3 py-1.5 rounded-lg text-xs font-bold text-ink bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°03</span>食宿指南
+        </a>
+        <a href="checklist.html" class="px-3 py-1.5 rounded-lg text-xs font-medium text-inkSecondary hover:text-ink hover:bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°04</span>採購清單
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-2 md:hidden">
+        <button id="mobile-menu-btn" aria-label="開啟導覽選單" class="p-2 rounded-lg border border-hairline bg-surface text-ink hover:bg-surfaceMuted">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-surface border-b border-hairline px-4 py-3 space-y-1">
+      <a href="map.html" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-surfaceMuted">
+        <span>路線與行程</span>
+        <span class="font-mono text-xs text-coral">N°01</span>
+      </a>
+      <a href="gallery.html" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-surfaceMuted">
+        <span>實拍寫真</span>
+        <span class="font-mono text-xs text-coral">N°02</span>
+      </a>
+      <a href="stays.html" aria-current="page" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-bold text-ink bg-surfaceMuted">
+        <span>食宿指南</span>
+        <span class="font-mono text-xs text-coral">N°03</span>
+      </a>
+      <a href="checklist.html" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-surfaceMuted">
+        <span>採購清單</span>
+        <span class="font-mono text-xs text-coral">N°04</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top" class="bg-canvas">
+    <section id="stays-dining" class="py-14 sm:py-20 bg-canvas border-b border-hairline scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- 標題與說明 -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <div class="font-mono text-xs font-bold text-coral uppercase tracking-widest mb-2">
+              N°03 · STAYS & CULINARY STOPS
+            </div>
+            <h2 class="font-editorial-display text-2xl sm:text-4xl font-bold text-ink tracking-wide leading-snug">
+              食宿指南
+            </h2>
+          </div>
+          <p class="text-sm text-inkSecondary max-w-md leading-relaxed">
+            長途自駕最需要設備齊全的公寓式住宿大展廚藝，當然也不能錯過產地直送的西澳岩龍蝦。點擊下方區域可快速篩選沿線食宿。
+          </p>
+        </div>
+
+        <!-- 新增：沿線區域快速篩選膠囊列 -->
+        <div class="flex flex-wrap items-center gap-2 mb-10 pb-6 border-b border-hairline" role="tablist" aria-label="地區篩選">
+          <span class="font-mono text-[11px] font-bold text-inkMuted uppercase tracking-wider mr-1">FILTER BY REGION:</span>
+          <button type="button" data-region="all" class="region-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-ink text-white border border-ink transition-colors cursor-pointer">
+            全部區域 (8)
+          </button>
+          <button type="button" data-region="jurien" class="region-filter-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-surface text-inkSecondary border border-hairline hover:border-coral hover:text-ink transition-colors cursor-pointer">
+            DAY 01 · Jurien Bay
+          </button>
+          <button type="button" data-region="kalbarri" class="region-filter-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-surface text-inkSecondary border border-hairline hover:border-coral hover:text-ink transition-colors cursor-pointer">
+            DAY 02–03 · Kalbarri
+          </button>
+          <button type="button" data-region="cervantes" class="region-filter-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-surface text-inkSecondary border border-hairline hover:border-coral hover:text-ink transition-colors cursor-pointer">
+            DAY 04 · Cervantes
+          </button>
+          <button type="button" data-region="perth" class="region-filter-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-surface text-inkSecondary border border-hairline hover:border-coral hover:text-ink transition-colors cursor-pointer">
+            DAY 05–06 · Perth & Fremantle
+          </button>
+        </div>
+
+        <!-- 01 / 住宿區塊 -->
+        <div id="stays-section">
+          <div class="font-mono text-xs font-bold text-inkMuted uppercase tracking-wider mb-4">
+            01 / APARTMENT STAYS & KITCHEN AMENITIES
+          </div>
+          <div id="stays-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mb-12">
+            <!-- 住宿 1：Jurien Bay -->
+            <div data-region="jurien" class="stay-card bg-surface border border-hairline rounded-2xl overflow-hidden shadow-editorial flex flex-col justify-between group hover:border-coral/50 transition-all">
+              <div>
+                <div class="relative aspect-[16/10] bg-surfaceMuted border-b border-hairline overflow-hidden">
+                  <img
+                    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
+                    onerror="this.onerror=null; this.src='images/20260704_164546.jpg';"
+                    alt="Jurien Bay 海濱公寓與夕陽棧橋實景"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                    loading="lazy"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
+                  <span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-md bg-white/90 backdrop-blur-xs border border-hairline font-mono text-[10px] font-bold text-ink">
+                    COASTAL APT
+                  </span>
+                </div>
+
+                <div class="p-5 pb-0">
+                  <span class="font-mono text-[11px] font-bold text-coral">DAY 01 · JURIEN BAY</span>
+                  <h3 class="font-bold text-base text-ink mt-1.5 tracking-wide">Jurien Bay Motel Apartments</h3>
+                  <p class="text-xs text-inkSecondary mt-2 leading-relaxed">
+                    緊鄰長木棧橋與海岸步道，多臥室公寓格局寬敞，適合團體入住並烹煮第一晚熱騰騰的晚餐。
+                  </p>
+                  <div class="flex flex-wrap gap-1.5 mt-3.5">
+                    <span class="px-2 py-0.5 rounded bg-canvas border border-hairline text-[11px] font-medium text-ink">🍳 爐台</span>
+                    <span class="px-2 py-0.5 rounded bg-canvas border border-hairline text-[11px] font-medium text-ink">🔥 烤箱</span>
+                  </div>
+                </div>
+              </div>
+              <div class="p-5 pt-4">
+                <a href="https://maps.app.goo.gl/fv2KJWsqFN1hjCRh6" target="_blank" rel="noopener noreferrer" class="pt-3 border-t border-hairline flex items-center justify-between text-xs font-bold text-ink hover:text-coral transition-colors">
+                  <span>Google Maps 位置</span>
+                  <span class="font-mono">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- 住宿 2：Kalbarri -->
+            <div data-region="kalbarri" class="stay-card bg-surface border border-coral/40 rounded-2xl overflow-hidden shadow-editorial flex flex-col justify-between group hover:border-coral transition-all">
+              <div>
+                <div class="relative aspect-[16/10] bg-surfaceMuted border-b border-hairline overflow-hidden">
+                  <img
+                    src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=80"
+                    onerror="this.onerror=null; this.src='images/20260705_150013.jpg';"
+                    alt="Kalbarri Edge Resort 度假村泳池與戶外設施實景"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                    loading="lazy"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
+                  <span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-md bg-coral text-white font-mono text-[10px] font-bold">
+                    2 NIGHTS · BBQ
+                  </span>
+                </div>
+
+                <div class="p-5 pb-0">
+                  <span class="font-mono text-[11px] font-bold text-coral">DAY 02–03 · KALBARRI (2 NIGHTS)</span>
+                  <h3 class="font-bold text-base text-ink mt-1.5 tracking-wide">Kalbarri Edge Resort</h3>
+                  <p class="text-xs text-inkSecondary mt-2 leading-relaxed">
+                    設備最齊全的度假公寓！連住兩晚探索峽谷與海岸，晚上還能使用燒烤架與洗衣烘衣設備。
+                  </p>
+                  <div class="flex flex-wrap gap-1.5 mt-3.5">
+                    <span class="px-2 py-0.5 rounded bg-canvas border border-hairline text-[11px] font-medium text-ink">🍳 爐台/微波爐</span>
+                    <span class="px-2 py-0.5 rounded bg-canvas border border-hairline text-[11px] font-medium text-ink">🥩 燒烤架</span>
+                    <span class="px-2 py-0.5 rounded bg-canvas border border-hairline text-[11px] font-medium text-ink">🧺 洗衣/烘衣機</span>
+                  </div>
+                </div>
+              </div>
+              <div class="p-5 pt-4">
+                <a href="https://maps.app.goo.gl/PDAz4WGFHy9iEpQe7" target="_blank" rel="noopener noreferrer" class="pt-3 border-t border-hairline flex items-center justify-between text-xs font-bold text-ink hover:text-coral transition-colors">
+                  <span>Google Maps 位置</span>
+                  <span class="font-mono">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- 住宿 3：Cervantes -->
+            <div data-region="cervantes" class="stay-card bg-surface border border-hairline rounded-2xl overflow-hidden shadow-editorial flex flex-col justify-between group hover:border-coral/50 transition-all">
+              <div>
+                <div class="relative aspect-[16/10] bg-surfaceMuted border-b border-hairline overflow-hidden">
+                  <img
+                    src="images/20260707_170837.jpg"
+                    onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=900&q=80';"
+                    alt="RAC Cervantes Holiday Park 海濱營地與夕陽樹影實拍"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                    loading="lazy"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
+                  <span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-md bg-white/90 backdrop-blur-xs border border-hairline font-mono text-[10px] font-bold text-sage">
+                    HOLIDAY VILLA
+                  </span>
+                </div>
+
+                <div class="p-5 pb-0">
+                  <span class="font-mono text-[11px] font-bold text-coral">DAY 04 · CERVANTES</span>
+                  <h3 class="font-bold text-base text-ink mt-1.5 tracking-wide">RAC Cervantes Holiday Park</h3>
+                  <p class="text-xs text-inkSecondary mt-2 leading-relaxed">
+                    海濱度假村 Villa 房型，距離層疊石湖泊與著名的龍蝦屋非常近，園區環境悠閒舒適。
+                  </p>
+                  <div class="flex flex-wrap gap-1.5 mt-3.5">
+                    <span class="px-2 py-0.5 rounded bg-canvas border border-hairline text-[11px] font-medium text-ink">🍳 爐台/微波爐</span>
+                    <span class="px-2 py-0.5 rounded bg-canvas border border-hairline text-[11px] font-medium text-ink">🥩 燒烤架</span>
+                    <span class="px-2 py-0.5 rounded bg-canvas border border-hairline text-[11px] font-medium text-inkMuted">🧺 公共洗衣</span>
+                  </div>
+                </div>
+              </div>
+              <div class="p-5 pt-4">
+                <a href="https://maps.app.goo.gl/Pz6gp6ox8qZY2uAP8" target="_blank" rel="noopener noreferrer" class="pt-3 border-t border-hairline flex items-center justify-between text-xs font-bold text-ink hover:text-coral transition-colors">
+                  <span>Google Maps 位置</span>
+                  <span class="font-mono">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- 住宿 4：Perth CBD -->
+            <div data-region="perth" class="stay-card bg-surface border border-hairline rounded-2xl overflow-hidden shadow-editorial flex flex-col justify-between group hover:border-ocean/50 transition-all">
+              <div>
+                <div class="relative aspect-[16/10] bg-surfaceMuted border-b border-hairline overflow-hidden">
+                  <img
+                    src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=900&q=80"
+                    onerror="this.onerror=null; this.src='images/20260708_144301.jpg';"
+                    alt="Pensione Hotel Perth 伯斯市中心精品飯店客房實景"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                    loading="lazy"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
+                  <span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-md bg-ocean text-white font-mono text-[10px] font-bold">
+                    PERTH CBD · 2N
+                  </span>
+                </div>
+
+                <div class="p-5 pb-0">
+                  <span class="font-mono text-[11px] font-bold text-ocean">DAY 05–06 · PERTH CBD (2 NIGHTS)</span>
+                  <h3 class="font-bold text-base text-ink mt-1.5 tracking-wide">Pensione Hotel Perth</h3>
+                  <p class="text-xs text-inkSecondary mt-2 leading-relaxed">
+                    位於伯斯市中心精華地段，步行即可搭 CAT 免費公車或前往碼頭搭船去羅特尼斯島，交通極度便利。
+                  </p>
+                  <div class="flex flex-wrap gap-1.5 mt-3.5">
+                    <span class="px-2 py-0.5 rounded bg-canvas border border-hairline text-[11px] font-medium text-ink">🫖 房內煮水壺</span>
+                    <span class="px-2 py-0.5 rounded bg-canvas border border-hairline text-[11px] font-medium text-ink">🚆 市中心樞紐</span>
+                  </div>
+                </div>
+              </div>
+              <div class="p-5 pt-4">
+                <a href="https://maps.app.goo.gl/nXeU5xiVFLkhw1qD7" target="_blank" rel="noopener noreferrer" class="pt-3 border-t border-hairline flex items-center justify-between text-xs font-bold text-ink hover:text-coral transition-colors">
+                  <span>Google Maps 位置</span>
+                  <span class="font-mono">↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- 該區無住宿時的友善提示 -->
+          <div id="no-stays-msg" class="hidden mb-12 p-6 rounded-2xl border border-dashed border-hairline bg-surface/60 text-center text-xs font-mono text-inkMuted">
+            此區域行程為當日順遊或入住鄰近城鎮（如 Cervantes），無獨立過夜住宿。
+          </div>
+        </div>
+
+        <!-- 02 / 在地美食推薦 -->
+        <div id="dining-section">
+          <div class="font-mono text-xs font-bold text-inkMuted uppercase tracking-wider mb-4">
+            02 / CURATED LOCAL DINING
+          </div>
+          <div id="dining-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <!-- 餐廳 1：Finlay's Kalbarri -->
+            <div data-region="kalbarri" class="dining-card bg-surface border border-hairline rounded-2xl p-6 shadow-editorial flex flex-col justify-between hover:border-coral/50 transition-all">
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 rounded-xl bg-canvas border border-hairline text-2xl flex items-center justify-center shrink-0">🍺</div>
+                <div>
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <h3 class="font-bold text-base text-ink tracking-wide">Finlay's Kalbarri</h3>
+                    <span class="font-mono text-[11px] text-coral bg-coralSoft px-2 py-0.5 rounded">KALBARRI</span>
+                  </div>
+                  <p class="text-xs sm:text-sm text-inkSecondary mt-1.5 leading-relaxed">
+                    由舊魚工廠改建的西澳傳奇精釀啤酒館與海鮮餐廳！提供在地釀造的精釀啤酒與新鮮炭烤漁獲，露天用餐區充滿粗獷荒野氛圍。
+                  </p>
+                  <div class="flex flex-wrap gap-1.5 mt-3">
+                    <span class="px-2 py-0.5 rounded bg-canvas border border-hairline text-[11px] font-medium text-ink">🍻 在地精釀啤酒</span>
+                    <span class="px-2 py-0.5 rounded bg-canvas border border-hairline text-[11px] font-medium text-ink">🐟 炭烤現流海鮮</span>
+                  </div>
+                </div>
+              </div>
+              <a href="https://maps.google.com/?q=Finlay's+Kalbarri+WA" target="_blank" rel="noopener noreferrer" class="mt-4 pt-3 border-t border-hairline flex items-center justify-between text-xs font-bold text-ink hover:text-coral transition-colors">
+                <span>Google Maps 位置</span>
+                <span class="font-mono">↗</span>
+              </a>
+            </div>
+
+            <!-- 餐廳 2：Lobster Shack -->
+            <div data-region="cervantes" class="dining-card bg-surface border border-hairline rounded-2xl p-6 shadow-editorial flex flex-col justify-between hover:border-coral/50 transition-all">
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 rounded-xl bg-canvas border border-hairline text-2xl flex items-center justify-center shrink-0">🦞</div>
+                <div>
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <h3 class="font-bold text-base text-ink tracking-wide">Lobster Shack 龍蝦屋</h3>
+                    <span class="font-mono text-[11px] text-coral bg-coralSoft px-2 py-0.5 rounded">CERVANTES</span>
+                  </div>
+                  <p class="text-xs sm:text-sm text-inkSecondary mt-1.5 leading-relaxed">
+                    產地直送的新鮮西澳岩龍蝦！必點招牌<strong class="text-ink">奶油烤龍蝦</strong>或飽滿多汁的<strong class="text-ink">龍蝦卷</strong>，還可順道參加龍蝦工廠導覽。
+                  </p>
+                  <div class="flex flex-wrap gap-1.5 mt-3">
+                    <span class="px-2 py-0.5 rounded bg-canvas border border-hairline text-[11px] font-medium text-ink">🦞 奶油烤岩龍蝦</span>
+                    <span class="px-2 py-0.5 rounded bg-canvas border border-hairline text-[11px] font-medium text-ink">🥖 招牌龍蝦卷</span>
+                  </div>
+                </div>
+              </div>
+              <a href="https://maps.google.com/?q=Lobster+Shack+Cervantes+WA" target="_blank" rel="noopener noreferrer" class="mt-4 pt-3 border-t border-hairline flex items-center justify-between text-xs font-bold text-ink hover:text-coral transition-colors">
+                <span>Google Maps 位置</span>
+                <span class="font-mono">↗</span>
+              </a>
+            </div>
+
+            <!-- 餐廳 3：Little Creatures Brewery -->
+            <div data-region="perth" class="dining-card bg-surface border border-hairline rounded-2xl p-6 shadow-editorial flex flex-col justify-between hover:border-coral/50 transition-all">
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 rounded-xl bg-canvas border border-hairline text-2xl flex items-center justify-center shrink-0">🍻</div>
+                <div>
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <h3 class="font-bold text-base text-ink tracking-wide">Little Creatures Brewery</h3>
+                    <span class="font-mono text-[11px] text-amberAccent bg-amberSoft px-2 py-0.5 rounded">FREMANTLE</span>
+                  </div>
+                  <p class="text-xs sm:text-sm text-inkSecondary mt-1.5 leading-relaxed">
+                    澳洲最知名的精釀啤酒品牌發源地！緊鄰弗里曼特漁船港，點一杯招牌 Pale Ale 搭配窯烤披薩，感受海港週末的微醺慢活。
+                  </p>
+                  <div class="flex flex-wrap gap-1.5 mt-3">
+                    <span class="px-2 py-0.5 rounded bg-canvas border border-hairline text-[11px] font-medium text-ink">🍺 招牌 Pale Ale</span>
+                    <span class="px-2 py-0.5 rounded bg-canvas border border-hairline text-[11px] font-medium text-ink">🍕 手工窯烤披薩</span>
+                  </div>
+                </div>
+              </div>
+              <a href="https://maps.google.com/?q=Little+Creatures+Brewery+Fremantle+WA" target="_blank" rel="noopener noreferrer" class="mt-4 pt-3 border-t border-hairline flex items-center justify-between text-xs font-bold text-ink hover:text-coral transition-colors">
+                <span>Google Maps 位置</span>
+                <span class="font-mono">↗</span>
+              </a>
+            </div>
+
+            <!-- 餐廳 4：The Island at Elizabeth Quay -->
+            <div data-region="perth" class="dining-card bg-surface border border-hairline rounded-2xl p-6 shadow-editorial flex flex-col justify-between hover:border-coral/50 transition-all">
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 rounded-xl bg-canvas border border-hairline text-2xl flex items-center justify-center shrink-0">🌅</div>
+                <div>
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <h3 class="font-bold text-base text-ink tracking-wide">The Island at Elizabeth Quay</h3>
+                    <span class="font-mono text-[11px] text-ocean bg-oceanSoft px-2 py-0.5 rounded">PERTH QUAY</span>
+                  </div>
+                  <p class="text-xs sm:text-sm text-inkSecondary mt-1.5 leading-relaxed">
+                    坐落於天鵝河畔伊莉莎白堤岸的玻璃屋餐廳，適合在旅程最後一晚享用豐盛晚餐，欣賞伯斯夜景倒映在水面上的浪漫光影。
+                  </p>
+                  <div class="flex flex-wrap gap-1.5 mt-3">
+                    <span class="px-2 py-0.5 rounded bg-canvas border border-hairline text-[11px] font-medium text-ink">🌃 天鵝河畔夜景</span>
+                    <span class="px-2 py-0.5 rounded bg-canvas border border-hairline text-[11px] font-medium text-ink">🥩 精緻排餐酒館</span>
+                  </div>
+                </div>
+              </div>
+              <a href="https://maps.google.com/?q=The+Island+at+Elizabeth+Quay+Perth+WA" target="_blank" rel="noopener noreferrer" class="mt-4 pt-3 border-t border-hairline flex items-center justify-between text-xs font-bold text-ink hover:text-coral transition-colors">
+                <span>Google Maps 位置</span>
+                <span class="font-mono">↗</span>
+              </a>
+            </div>
+          </div>
+          <!-- 該區無餐廳時的友善提示 -->
+          <div id="no-dining-msg" class="hidden p-6 rounded-2xl border border-dashed border-hairline bg-surface/60 text-center text-xs font-mono text-inkMuted">
+            此站安排於海濱公寓（Jurien Bay Motel Apartments）自煮豐盛晚餐，未列入外食餐廳。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="border-t border-hairline bg-canvas" aria-label="頁面導覽">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex items-center justify-between gap-4">
+        <a href="gallery.html" class="group inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-hairline bg-surface text-sm font-bold text-ink hover:border-coral hover:text-coral transition-colors">
+          <span class="font-mono">←</span><span>實拍寫真</span>
+        </a>
+        <a href="checklist.html" class="group inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-hairline bg-surface text-sm font-bold text-ink hover:border-coral hover:text-coral transition-colors">
+          <span>採購清單</span><span class="font-mono">→</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="bg-ink text-canvas py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8A8882]">
+      <div class="flex items-center gap-2.5">
+        <span class="font-mono font-bold text-white">DANIEL · 7D6N ATLAS</span>
+        <span>— 西澳冬季旅行手札</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <p class="font-mono text-[11px]">CRAFTED FOR WESTERN AUSTRALIA WINTER ROAD TRIP 🦘</p>
+        <a href="#top" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#1F1F1D] border border-[#32322F] text-white font-bold text-xs hover:bg-coral hover:border-coral transition-colors">
+          <span>TOP</span>
+          <span class="font-mono">↑</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <!-- 地區篩選互動腳本 -->
+  <script>
+    (function initRegionFilter() {
+      const filterBtns = document.querySelectorAll('.region-filter-btn');
+      const stayCards = document.querySelectorAll('.stay-card');
+      const diningCards = document.querySelectorAll('.dining-card');
+      const noStaysMsg = document.getElementById('no-stays-msg');
+      const noDiningMsg = document.getElementById('no-dining-msg');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const targetRegion = btn.dataset.region;
+
+          // 更新按鈕高亮樣式
+          filterBtns.forEach(b => {
+            if (b.dataset.region === targetRegion) {
+              b.className = 'region-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-ink text-white border border-ink transition-colors cursor-pointer';
+            } else {
+              b.className = 'region-filter-btn px-3.5 py-1.5 rounded-full text-xs font-medium bg-surface text-inkSecondary border border-hairline hover:border-coral hover:text-ink transition-colors cursor-pointer';
+            }
+          });
+
+          // 篩選住宿卡片
+          let visibleStays = 0;
+          stayCards.forEach(card => {
+            const match = targetRegion === 'all' || card.dataset.region === targetRegion;
+            card.classList.toggle('hidden', !match);
+            if (match) visibleStays++;
+          });
+          noStaysMsg.classList.toggle('hidden', visibleStays > 0);
+
+          // 篩選餐廳卡片
+          let visibleDining = 0;
+          diningCards.forEach(card => {
+            const match = targetRegion === 'all' || card.dataset.region === targetRegion;
+            card.classList.toggle('hidden', !match);
+            if (match) visibleDining++;
+          });
+          noDiningMsg.classList.toggle('hidden', visibleDining > 0);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

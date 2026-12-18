@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>路線與每日行程｜西澳 7 天 6 夜冬季自助遊手札｜Daniel Website</title>
+  <!-- 網站圖示 Favicon -->
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <!-- Tailwind CSS（CDN）＋ 設定檔 -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <!-- 樣式 -->
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/map.css" />
+</head>
+<body class="selection:bg-coralSoft selection:text-coral">
+
+  <!-- 1. Wandria 風格極簡頂部導覽列 -->
+  <header class="sticky top-0 z-50 bg-canvas/90 backdrop-blur-md border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- 品牌識別 -->
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-20 h-8 rounded-lg bg-ink text-white flex items-center justify-center font-mono font-bold text-xs tracking-tighter group-hover:bg-coral transition-colors">
+          DANIEL
+        </div>
+        <div class="flex items-baseline gap-2.5">
+          <span class="font-bold text-base tracking-wide text-ink">西澳自助遊手札</span>
+          <span class="hidden sm:inline-block font-mono text-[11px] text-inkMuted uppercase tracking-widest border-l border-hairline pl-2.5">
+            WEST COAST · 7D6N
+          </span>
+        </div>
+      </a>
+
+      <!-- 桌機版編號章節導覽 -->
+      <nav class="hidden md:flex items-center gap-1">
+        <a href="map.html" class="px-3 py-1.5 rounded-lg text-xs font-medium text-inkSecondary hover:text-ink hover:bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°01</span>路線與行程
+        </a>
+        <a href="gallery.html" class="px-3 py-1.5 rounded-lg text-xs font-medium text-inkSecondary hover:text-ink hover:bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°02</span>實拍寫真
+        </a>
+        <a href="stays.html" class="px-3 py-1.5 rounded-lg text-xs font-medium text-inkSecondary hover:text-ink hover:bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°03</span>食宿指南
+        </a>
+        <a href="checklist.html" class="px-3 py-1.5 rounded-lg text-xs font-medium text-inkSecondary hover:text-ink hover:bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°04</span>採購清單
+        </a>
+      </nav>
+
+      <!-- 手機選單按鈕 -->
+      <div class="flex items-center gap-2 md:hidden">
+        <button id="mobile-menu-btn" aria-label="開啟導覽選單" class="p-2 rounded-lg border border-hairline bg-surface text-ink hover:bg-surfaceMuted">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- 手機版下拉導覽 -->
+    <div id="mobile-menu" class="hidden md:hidden bg-surface border-b border-hairline px-4 py-3 space-y-1">
+      <a href="map.html" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-surfaceMuted">
+        <span>路線與行程</span>
+        <span class="font-mono text-xs text-coral">N°01</span>
+      </a>
+      <a href="gallery.html" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-surfaceMuted">
+        <span>實拍寫真</span>
+        <span class="font-mono text-xs text-coral">N°02</span>
+      </a>
+      <a href="stays.html" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-surfaceMuted">
+        <span>食宿指南</span>
+        <span class="font-mono text-xs text-coral">N°03</span>
+      </a>
+      <a href="checklist.html" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-surfaceMuted">
+        <span>採購清單</span>
+        <span class="font-mono text-xs text-coral">N°04</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- N°01｜左：互動路線地圖 ／ 右：DAY 01–07 每日行程表 -->
+    <section id="atlas-timeline" class="py-12 sm:py-16 scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- 章節標頭 -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <div class="font-mono text-xs font-bold text-coral uppercase tracking-widest mb-2">
+              N°01 · ROUTE ATLAS & DAILY ITINERARY
+            </div>
+            <h2 class="font-editorial-display text-2xl sm:text-4xl font-bold text-ink tracking-wide leading-snug">
+              互動路線與每日行程表
+            </h2>
+          </div>
+          <p class="text-sm text-inkSecondary max-w-md leading-relaxed">
+            點擊上方 DAY 01 至 DAY 07 按鈕或左側地圖地標，橘色露營車就會沿著海岸線移動並同步展開完整行程。
+          </p>
+        </div>
+
+        <!-- Wandria 瀏覽器視窗外框 -->
+        <div class="bg-surface border border-hairline rounded-3xl shadow-atlas overflow-hidden">
+          <!-- 視窗頂部狀態列 -->
+          <div class="bg-surfaceMuted/80 border-b border-hairline px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <div class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#E5E2DC]"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-[#E5E2DC]"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-[#E5E2DC]"></span>
+              </div>
+              <div class="hidden sm:flex items-center gap-2 px-3 py-1 rounded-md bg-surface border border-hairline font-mono text-[11px] text-inkSecondary">
+                <span class="w-2 h-2 rounded-full bg-coral animate-pulse"></span>
+                <span id="vehicle-status-text">VEHICLE AT: 伯斯機場 & 超市補給站</span>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-2 font-mono text-xs text-inkSecondary bg-surface px-3 py-1 rounded-full border border-hairline">
+              <span class="text-inkMuted">GPS</span>
+              <span id="live-gps-readout" class="font-semibold text-ink">31.9385° S · 115.9672° E</span>
+            </div>
+          </div>
+
+          <!-- DAY 01 – DAY 07 按鈕列（置於互動地圖及行程表上方，橫跨雙欄） -->
+          <div class="border-b border-hairline px-4 sm:px-6 py-3.5 bg-surface flex items-center gap-2 overflow-x-auto no-scrollbar" id="itinerary-tabs"></div>
+
+          <!-- 左右並排主舞台：左側互動地圖 (佔 5 欄) + 右側行程表 (佔 7 欄) -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-start">
+            
+            <!-- 左側：現代向量插畫地圖畫布 -->
+            <div class="lg:col-span-5 lg:sticky lg:top-16 bg-[#EBF3F9] relative border-b lg:border-b-0 lg:border-r border-hairline flex flex-col justify-between">
+              <svg id="wa-illustrated-map" viewBox="0 0 640 730" class="w-full h-auto block select-none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="modernOceanGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#DCEBFA" />
+                    <stop offset="55%" stop-color="#E7F2FC" />
+                    <stop offset="100%" stop-color="#D2E5F7" />
+                  </linearGradient>
+                  <linearGradient id="modernLandGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#F2D7BD" />
+                    <stop offset="35%" stop-color="#F8EAD8" />
+                    <stop offset="75%" stop-color="#FAF4EA" />
+                    <stop offset="100%" stop-color="#EEF3E8" />
+                  </linearGradient>
+                  <filter id="cleanShadow" x="-20%" y="-20%" width="140%" height="140%">
+                    <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#141413" flood-opacity="0.16" />
+                  </filter>
+                </defs>
+
+                <!-- 1. 印度洋海面底色 -->
+                <rect width="640" height="760" fill="url(#modernOceanGrad)" />
+                
+                <!-- 經緯度細格線 -->
+                <g stroke="#2563EB" stroke-opacity="0.08" stroke-width="1">
+                  <line x1="0" y1="150" x2="640" y2="150" />
+                  <line x1="0" y1="300" x2="640" y2="300" />
+                  <line x1="0" y1="450" x2="640" y2="450" />
+                  <line x1="0" y1="600" x2="640" y2="600" />
+                  <line x1="160" y1="0" x2="160" y2="760" />
+                  <line x1="320" y1="0" x2="320" y2="760" />
+                  <line x1="480" y1="0" x2="480" y2="760" />
+                </g>
+
+                <!-- 海洋圖資文字與插畫點綴 -->
+                <g>
+                  <text x="36" y="48" font-family="Fraunces, Georgia, serif" font-style="italic" font-weight="700" font-size="16" fill="#2563EB" letter-spacing="2.5" opacity="0.5">INDIAN OCEAN</text>
+                  <text x="36" y="66" font-family="JetBrains Mono, monospace" font-weight="500" font-size="10" fill="#2563EB" opacity="0.45">27°S — 32°S · CORAL COAST</text>
+
+                  <path d="M42 155 Q65 149 88 155 T134 155" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.85" />
+                  <path d="M68 320 Q92 314 116 320 T164 320" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.85" />
+                  <path d="M48 485 Q75 479 102 485 T156 485" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.85" />
+
+                  <!-- 冬季遷徙座頭鯨 -->
+                  <g transform="translate(76, 198)">
+                    <path d="M10 26 Q34 8 68 19 Q80 23 89 14 Q86 25 92 32 Q77 28 68 32 Q34 42 10 26 Z" fill="#3B82F6" />
+                    <path d="M22 30 Q40 37 62 32" stroke="#EFF6FF" stroke-width="2.5" fill="none" stroke-linecap="round" />
+                    <path d="M33 11 Q28 1 21 5 M35 11 Q40 1 47 5" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" />
+                    <text x="48" y="50" text-anchor="middle" font-family="Zen Maru Gothic, sans-serif" font-size="10" font-weight="700" fill="#2563EB" opacity="0.8">冬季座頭鯨遷徙</text>
+                  </g>
+
+                  <!-- 指南針羅盤 -->
+                  <g transform="translate(580, 56)">
+                    <circle cx="0" cy="0" r="20" fill="#FFFFFF" stroke="#D5D1C8" stroke-width="1.5" />
+                    <polygon points="0,-14 4,-3 0,-5 -4,-3" fill="#E05A3A" />
+                    <polygon points="0,14 4,3 0,5 -4,3" fill="#A8A29E" />
+                    <text x="0" y="-24" text-anchor="middle" font-family="Fraunces, serif" font-weight="700" font-size="11" fill="#5C5B57">N</text>
+                  </g>
+                </g>
+
+                <!-- 2. 西澳海岸線與陸地 -->
+                <path d="M 215 0 L 640 0 L 640 760 L 325 760 Q 315 715 310 670 Q 305 630 320 595 Q 310 555 285 510 Q 260 465 245 415 Q 225 355 205 305 Q 185 250 175 190 Q 165 130 170 70 Q 175 30 215 0 Z" 
+                      fill="#FFFFFF" opacity="0.45" />
+                <path d="M 225 0 L 640 0 L 640 760 L 335 760 Q 325 715 320 670 Q 315 630 330 595 Q 320 555 295 510 Q 270 465 255 415 Q 235 355 215 305 Q 195 250 185 190 Q 175 130 180 70 Q 185 30 225 0 Z" 
+                      fill="url(#modernLandGrad)" stroke="#DFC7AC" stroke-width="2.5" />
+
+                <!-- 3. 精緻地景向量插畫 -->
+                <g transform="translate(262, 50)">
+                  <path d="M0 44 L24 8 L52 15 L78 2 L112 34 L132 46 Z" fill="#D96B4C" />
+                  <path d="M24 8 L44 44 L78 2 L94 44 L112 34" stroke="#B04B30" stroke-width="1.8" fill="none" />
+                  <path d="M86 33 Q94 19 102 33" stroke="#FAF4EA" stroke-width="3.5" fill="none" />
+                </g>
+
+                <g transform="translate(192, 165)">
+                  <ellipse cx="32" cy="18" rx="30" ry="14" transform="rotate(-18 32 18)" fill="#F094A8" stroke="#FFFFFF" stroke-width="2" />
+                  <ellipse cx="30" cy="17" rx="17" ry="6.5" transform="rotate(-18 30 17)" fill="#FAD2DC" />
+                </g>
+
+                <g transform="translate(222, 260)">
+                  <path d="M8 44 L12 10 L22 10 L26 44 Z" fill="#FFFFFF" stroke="#141413" stroke-width="1.5" />
+                  <path d="M10 32 L24 32 L23 22 L11 22 Z" fill="#E05A3A" />
+                  <path d="M8 10 L17 2 L26 10 Z" fill="#E05A3A" />
+                </g>
+
+                <g transform="translate(295, 445)">
+                  <polygon points="4,28 9,6 14,28" fill="#D99B38" />
+                  <polygon points="18,30 24,2 30,30" fill="#BA7E22" />
+                  <polygon points="34,27 38,10 43,27" fill="#D99B38" />
+                  <polygon points="46,29 51,14 55,29" fill="#BA7E22" />
+                </g>
+
+                <g transform="translate(310, 505)">
+                  <path d="M0 24 Q22 4 45 20 Q65 8 85 24 Z" fill="#FFFFFF" stroke="#E2DFD7" stroke-width="1.5" />
+                </g>
+
+                <g transform="translate(475, 290)">
+                  <ellipse cx="26" cy="42" rx="11" ry="17" transform="rotate(-15 26 42)" fill="#C68B59" />
+                  <circle cx="20" cy="18" r="8.5" fill="#C68B59" />
+                  <ellipse cx="16" cy="7" rx="2.8" ry="7.5" transform="rotate(-15 16 7)" fill="#C68B59" />
+                  <ellipse cx="24" cy="7" rx="2.8" ry="7.5" transform="rotate(15 24 7)" fill="#C68B59" />
+                  <path d="M35 50 Q50 54 54 42" stroke="#C68B59" stroke-width="4.5" fill="none" stroke-linecap="round" />
+                  <circle cx="17" cy="16" r="1.4" fill="#141413" />
+                  <rect x="-16" y="62" width="88" height="19" rx="9.5" fill="#FFFFFF" stroke="#E6E3DC" stroke-width="1" />
+                  <text x="28" y="75" text-anchor="middle" font-family="Zen Maru Gothic, sans-serif" font-size="9.5" font-weight="700" fill="#C94A2C">17:00後防袋鼠</text>
+                </g>
+
+                <g transform="translate(495, 160)">
+                  <rect x="16" y="25" width="4" height="20" fill="#8C6239" />
+                  <circle cx="18" cy="18" r="13" fill="#68A375" />
+                  <circle cx="10" cy="24" r="9" fill="#4A7C59" />
+                  <circle cx="27" cy="23" r="9" fill="#5A9367" />
+                </g>
+
+                <g transform="translate(365, 580)">
+                  <path d="M-25 32 Q10 22 45 32 T115 28" stroke="#60A5FA" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.65" />
+                  <rect x="28" y="4" width="9" height="24" rx="1" fill="#64748B" />
+                  <rect x="40" y="-4" width="11" height="32" rx="1" fill="#334155" />
+                  <rect x="54" y="8" width="8" height="20" rx="1" fill="#64748B" />
+                </g>
+
+                <g transform="translate(155, 585)">
+                  <ellipse cx="48" cy="36" rx="44" ry="20" fill="#EAD7A4" stroke="#FFFFFF" stroke-width="2" />
+                  <ellipse cx="48" cy="34" rx="34" ry="13" fill="#86EFAC" opacity="0.45" />
+                  <g transform="translate(33, 12)">
+                    <circle cx="14" cy="14" r="9.5" fill="#B88B68" />
+                    <circle cx="6" cy="7" r="3.2" fill="#A67B5B" />
+                    <circle cx="22" cy="7" r="3.2" fill="#A67B5B" />
+                    <circle cx="11" cy="13" r="1.4" fill="#141413" />
+                    <circle cx="17" cy="13" r="1.4" fill="#141413" />
+                    <path d="M10 17 Q14 21 18 17" stroke="#141413" stroke-width="1.5" fill="none" stroke-linecap="round" />
+                  </g>
+                </g>
+
+                <!-- 4. Wandria 動態自駕路線弧線 & 渡輪航線 -->
+                <path d="M 435 612 Q 390 565 345 525 Q 315 495 295 455 Q 275 415 262 372 Q 245 325 232 282 Q 215 230 205 182 Q 200 140 218 108 Q 255 82 308 82" 
+                      stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.85" />
+                <path d="M 435 612 Q 390 565 345 525 Q 315 495 295 455 Q 275 415 262 372 Q 245 325 232 282 Q 215 230 205 182 Q 200 140 218 108 Q 255 82 308 82" 
+                      stroke="#E05A3A" stroke-width="2.8" stroke-dasharray="7 7" fill="none" stroke-linecap="round" class="route-arc-animated" />
+
+                <path d="M 435 612 L 372 612 L 338 668" stroke="#2E6F40" stroke-width="2.5" stroke-dasharray="4 5" fill="none" stroke-linecap="round" />
+                <path d="M 372 612 Q 290 618 205 620" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="4 6" fill="none" stroke-linecap="round" class="route-arc-animated" />
+
+                <!-- 5. 互動景點地標群組 -->
+                <g id="map-pins-layer"></g>
+
+                <!-- 6. 可愛移動小車車 / 渡輪圖示 -->
+                <g id="vehicle-group" transform="translate(435, 612)" style="pointer-events: none;">
+                  <ellipse cx="0" cy="14" rx="20" ry="5" fill="#141413" opacity="0.18" />
+                  
+                  <!-- 模式 A: 橘色露營休旅車 -->
+                  <g id="campervan-sprite" class="vehicle-idle" transform="translate(-26, -24)">
+                    <rect x="13" y="2" width="22" height="6" rx="2.5" fill="#F59E0B" stroke="#141413" stroke-width="1.6" />
+                    <line x1="17" y1="8" x2="17" y2="11" stroke="#141413" stroke-width="1.8" />
+                    <line x1="31" y1="8" x2="31" y2="11" stroke="#141413" stroke-width="1.8" />
+                    <path d="M6 19 C6 13, 11 10, 18 10 L35 10 C42 10, 46 14, 47 19 L49 26 C49 29, 47 31, 44 31 L8 31 C5 31, 4 29, 4 26 Z" fill="#E05A3A" stroke="#141413" stroke-width="1.8" />
+                    <rect x="12" y="13" width="10" height="7" rx="2" fill="#EFF6FF" stroke="#141413" stroke-width="1.4" />
+                    <rect x="25" y="13" width="13" height="7" rx="2" fill="#EFF6FF" stroke="#141413" stroke-width="1.4" />
+                    <line x1="6" y1="24" x2="47" y2="24" stroke="#FFFFFF" stroke-width="2.2" />
+                    <circle cx="47" cy="24" r="2" fill="#FDE047" />
+                    <circle cx="14" cy="31" r="5" fill="#141413" />
+                    <circle cx="14" cy="31" r="2" fill="#F8FAFC" />
+                    <circle cx="38" cy="31" r="5" fill="#141413" />
+                    <circle cx="38" cy="31" r="2" fill="#F8FAFC" />
+                  </g>
+
+                  <!-- 模式 B: 可愛小渡輪 -->
+                  <g id="ferry-sprite" class="vehicle-idle hidden" transform="translate(-26, -24)">
+                    <rect x="13" y="8" width="24" height="11" rx="3" fill="#FFFFFF" stroke="#141413" stroke-width="1.6" />
+                    <rect x="17" y="11" width="6" height="5" rx="1" fill="#60A5FA" />
+                    <rect x="26" y="11" width="6" height="5" rx="1" fill="#60A5FA" />
+                    <rect x="21" y="3" width="6" height="5" fill="#F094A8" stroke="#141413" stroke-width="1.4" />
+                    <path d="M4 19 L48 19 L41 30 L11 30 Z" fill="#2563EB" stroke="#141413" stroke-width="1.8" />
+                    <path d="M6 32 Q16 29 26 32 T46 32" stroke="#FFFFFF" stroke-width="2.2" fill="none" stroke-linecap="round" />
+                  </g>
+                </g>
+              </svg>
+
+              <!-- 地圖底部圖例說明條 -->
+              <div class="bg-surface/90 backdrop-blur-xs border-t border-hairline px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px] text-inkSecondary">
+                <div class="flex items-center gap-3">
+                  <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-0.5 bg-coral inline-block"></span> 自駕公路</span>
+                  <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-0.5 bg-ocean inline-block"></span> 渡輪</span>
+                  <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-0.5 bg-sage inline-block"></span> 市區火車</span>
+                </div>
+                <span class="font-mono font-semibold text-ink">CLICK PIN TO DRIVE</span>
+              </div>
+            </div>
+
+            <!-- 右側：每日行程表內容 -->
+            <div id="timeline-section" class="lg:col-span-7 bg-surface p-5 sm:p-8">
+              <div id="itinerary-content"></div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 頁面導覽：上一頁 / 下一頁 -->
+    <nav class="border-t border-hairline bg-canvas" aria-label="頁面導覽">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex items-center justify-between gap-4">
+        <a href="index.html" class="group inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-hairline bg-surface text-sm font-bold text-ink hover:border-coral hover:text-coral transition-colors">
+          <span class="font-mono">←</span><span>首頁</span>
+        </a>
+        <a href="gallery.html" class="group inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-hairline bg-surface text-sm font-bold text-ink hover:border-coral hover:text-coral transition-colors">
+          <span>實拍寫真</span><span class="font-mono">→</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <!-- 8. 全螢幕高清照片燈箱 Modal -->
+  <div id="photo-lightbox" class="fixed inset-0 z-50 hidden bg-ink/90 backdrop-blur-md flex items-center justify-center p-4 sm:p-8">
+    <button id="lightbox-close" aria-label="關閉照片檢視" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-white/15 hover:bg-coral text-white flex items-center justify-center font-mono text-lg transition-colors cursor-pointer">
+      ✕
+    </button>
+    <button id="lightbox-prev" aria-label="上一張照片" class="absolute left-4 sm:left-8 w-11 h-11 rounded-full bg-white/15 hover:bg-white/30 text-white flex items-center justify-center font-mono text-lg transition-colors cursor-pointer">
+      ←
+    </button>
+    <button id="lightbox-next" aria-label="下一張照片" class="absolute right-4 sm:right-8 w-11 h-11 rounded-full bg-white/15 hover:bg-white/30 text-white flex items-center justify-center font-mono text-lg transition-colors cursor-pointer">
+      →
+    </button>
+
+    <div class="max-w-4xl w-full flex flex-col items-center">
+      <div class="relative rounded-2xl overflow-hidden border border-white/15 shadow-2xl bg-black">
+        <img id="lightbox-img" src="" alt="西澳實拍放大檢視" class="max-h-[75vh] w-auto object-contain mx-auto" />
+      </div>
+      <div class="mt-4 text-center text-white">
+        <div id="lightbox-meta" class="font-mono text-xs text-coral uppercase tracking-widest">DAY 01 · 2026.07.04</div>
+        <h4 id="lightbox-title" class="font-editorial-display text-lg sm:text-xl font-bold mt-1 tracking-wide">尖峰石陣 The Pinnacles Desert</h4>
+        <p id="lightbox-desc" class="text-xs sm:text-sm text-white/75 mt-1 max-w-xl">午後陽光斜射下的古老石灰岩柱群</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 9. 簡潔品牌頁尾 -->
+  <footer class="bg-ink text-canvas py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8A8882]">
+      <div class="flex items-center gap-2.5">
+        <span class="font-mono font-bold text-white">DANIEL · 7D6N ATLAS</span>
+        <span>— 西澳冬季旅行手札</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <p class="font-mono text-[11px]">CRAFTED FOR WESTERN AUSTRALIA WINTER ROAD TRIP 🦘</p>
+        <a href="#top" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#1F1F1D] border border-[#32322F] text-white font-bold text-xs hover:bg-coral hover:border-coral transition-colors">
+          <span>TOP</span>
+          <span class="font-mono">↑</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/common.js"></script>
+  <script src="js/data/photos.js"></script>
+  <script src="js/data/map-spots.js"></script>
+  <script src="js/data/itinerary.js"></script>
+  <script src="js/lightbox.js"></script>
+  <script src="js/map.js"></script>
+</body>
+</html>
