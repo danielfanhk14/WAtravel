@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>採購清單｜西澳 7 天 6 夜冬季自助遊手札｜Daniel Website</title>
+  <!-- 網站圖示 Favicon -->
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+</head>
+<body class="selection:bg-coralSoft selection:text-coral">
+
+  <header class="sticky top-0 z-50 bg-canvas/90 backdrop-blur-md border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-20 h-8 rounded-lg bg-ink text-white flex items-center justify-center font-mono font-bold text-xs tracking-tighter group-hover:bg-coral transition-colors">
+          DANIEL
+        </div>
+        <div class="flex items-baseline gap-2.5">
+          <span class="font-bold text-base tracking-wide text-ink">西澳自助遊手札</span>
+          <span class="hidden sm:inline-block font-mono text-[11px] text-inkMuted uppercase tracking-widest border-l border-hairline pl-2.5">
+            WEST COAST · 7D6N
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-1">
+        <a href="map.html" class="px-3 py-1.5 rounded-lg text-xs font-medium text-inkSecondary hover:text-ink hover:bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°01</span>路線與行程
+        </a>
+        <a href="gallery.html" class="px-3 py-1.5 rounded-lg text-xs font-medium text-inkSecondary hover:text-ink hover:bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°02</span>實拍寫真
+        </a>
+        <a href="stays.html" class="px-3 py-1.5 rounded-lg text-xs font-medium text-inkSecondary hover:text-ink hover:bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°03</span>食宿指南
+        </a>
+        <!-- 當前頁面高亮提示 -->
+        <a href="checklist.html" aria-current="page" class="px-3 py-1.5 rounded-lg text-xs font-bold text-ink bg-surfaceMuted transition-colors">
+          <span class="font-mono text-coral mr-1">N°04</span>採購清單
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-2 md:hidden">
+        <button id="mobile-menu-btn" aria-label="開啟導覽選單" class="p-2 rounded-lg border border-hairline bg-surface text-ink hover:bg-surfaceMuted">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-surface border-b border-hairline px-4 py-3 space-y-1">
+      <a href="map.html" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-surfaceMuted">
+        <span>路線與行程</span>
+        <span class="font-mono text-xs text-coral">N°01</span>
+      </a>
+      <a href="gallery.html" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-surfaceMuted">
+        <span>實拍寫真</span>
+        <span class="font-mono text-xs text-coral">N°02</span>
+      </a>
+      <a href="stays.html" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-surfaceMuted">
+        <span>食宿指南</span>
+        <span class="font-mono text-xs text-coral">N°03</span>
+      </a>
+      <a href="checklist.html" aria-current="page" class="mobile-nav-link flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-bold text-ink bg-surfaceMuted">
+        <span>採購清單</span>
+        <span class="font-mono text-xs text-coral">N°04</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section id="checklist" class="py-14 sm:py-20 scroll-mt-16">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div>
+            <div class="font-mono text-xs font-bold text-coral uppercase tracking-widest mb-2">
+              N°04 · CURATED SHOPPING & SOUVENIR GUIDE
+            </div>
+            <h2 class="font-editorial-display text-2xl sm:text-4xl font-bold text-ink tracking-wide leading-snug">
+              旅人實測：超市與必買伴手禮
+            </h2>
+          </div>
+          <p class="text-sm text-inkSecondary max-w-md leading-relaxed">
+            整理我們這趟西澳自駕實際採買、親測好吃又好用的 16 項戰利品！點擊卡片可加入你的願望清單，並一鍵複製存進手機備忘錄帶出國。
+          </p>
+        </div>
+
+        <div class="bg-surface border border-hairline rounded-3xl p-6 sm:p-8 shadow-editorial">
+          <!-- 頂部進度條 ＋ 複製分享按鈕 -->
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-hairline">
+            <div class="flex-1">
+              <div class="flex items-center justify-between text-xs font-mono mb-2">
+                <span class="text-inkSecondary uppercase">MY WISHLIST SELECTION</span>
+                <span id="checklist-progress-text" class="font-bold text-coral">已加入願望清單：0 / 16 項 (0%)</span>
+              </div>
+              <div class="w-full h-2 bg-surfaceMuted rounded-full overflow-hidden">
+                <div id="checklist-progress-bar" class="h-full bg-coral transition-all duration-300" style="width: 0%"></div>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-2 self-start md:self-end shrink-0">
+              <button id="copy-checklist-btn" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-coral hover:bg-ink text-white font-bold text-xs tracking-wide shadow-xs transition-colors cursor-pointer">
+                <span>複製清單給旅伴</span>
+                <span class="font-mono">📋</span>
+              </button>
+              <button id="reset-checklist-btn" type="button" class="px-3 py-2 rounded-lg border border-hairline bg-canvas hover:bg-surfaceMuted text-inkSecondary font-mono text-xs transition-colors cursor-pointer">
+                清空
+              </button>
+            </div>
+          </div>
+
+          <!-- 分類篩選頁籤（新增「★ 旅人私心必買」快速篩選） -->
+          <div class="flex flex-wrap gap-2 my-6" id="shopping-tabs">
+            <button data-cat="all" class="shop-tab-btn active px-4 py-1.5 rounded-full text-xs font-bold bg-ink text-white transition-all cursor-pointer">
+              全部實測清單 (16)
+            </button>
+            <button data-cat="must" class="shop-tab-btn px-4 py-1.5 rounded-full text-xs font-medium bg-surfaceMuted text-inkSecondary hover:text-ink transition-all cursor-pointer">
+              ★ 旅人私心必買 (8)
+            </button>
+            <button data-cat="supply" class="shop-tab-btn px-4 py-1.5 rounded-full text-xs font-medium bg-surfaceMuted text-inkSecondary hover:text-ink transition-all cursor-pointer">
+              Day 1 自煮補給 (5)
+            </button>
+            <button data-cat="supermarket" class="shop-tab-btn px-4 py-1.5 rounded-full text-xs font-medium bg-surfaceMuted text-inkSecondary hover:text-ink transition-all cursor-pointer">
+              澳洲超市必買零食 (5)
+            </button>
+            <button data-cat="souvenir" class="shop-tab-btn px-4 py-1.5 rounded-full text-xs font-medium bg-surfaceMuted text-inkSecondary hover:text-ink transition-all cursor-pointer">
+              西澳特產與藥妝 (6)
+            </button>
+          </div>
+
+          <!-- 清單卡片容器 -->
+          <div id="checklist-items-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="border-t border-hairline bg-canvas" aria-label="頁面導覽">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex items-center justify-between gap-4">
+        <a href="stays.html" class="group inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-hairline bg-surface text-sm font-bold text-ink hover:border-coral hover:text-coral transition-colors">
+          <span class="font-mono">←</span><span>食宿指南</span>
+        </a>
+        <a href="index.html" class="group inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-hairline bg-surface text-sm font-bold text-ink hover:border-coral hover:text-coral transition-colors">
+          <span>回首頁</span><span class="font-mono">→</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="bg-ink text-canvas py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8A8882]">
+      <div class="flex items-center gap-2.5">
+        <span class="font-mono font-bold text-white">DANIEL · 7D6N ATLAS</span>
+        <span>— 西澳冬季旅行手札</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <p class="font-mono text-[11px]">CRAFTED FOR WESTERN AUSTRALIA WINTER ROAD TRIP 🦘</p>
+        <a href="#top" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#1F1F1D] border border-[#32322F] text-white font-bold text-xs hover:bg-coral hover:border-coral transition-colors">
+          <span>TOP</span>
+          <span class="font-mono">↑</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/data/checklist.js"></script>
+  <script src="js/checklist.js"></script>
+</body>
+</html>
