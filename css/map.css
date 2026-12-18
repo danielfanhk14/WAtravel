@@ -1,1 +1,89 @@
+/* 動態航線虛線流動效果 */
+@keyframes dashFlow {
+  to {
+    stroke-dashoffset: -32;
+  }
+}
+.route-arc-animated {
+  animation: dashFlow 1.6s linear infinite;
+}
 
+/* 小車車平滑移動與行駛動態 */
+#vehicle-group {
+  transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+  transform-origin: center center;
+}
+
+@keyframes carIdleHover {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-2px); }
+}
+@keyframes carDrivePulse {
+  0%, 100% { transform: translateY(0px) scale(1.04); }
+  30% { transform: translateY(-4px) rotate(-2deg) scale(1.07); }
+  70% { transform: translateY(-2px) rotate(2deg) scale(1.07); }
+}
+.vehicle-idle {
+  animation: carIdleHover 2.2s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.vehicle-driving {
+  animation: carDrivePulse 0.35s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* 地標脈衝波紋 */
+@keyframes pinRipple {
+  0% { transform: scale(0.85); opacity: 0.85; }
+  75% { transform: scale(1.85); opacity: 0; }
+  100% { transform: scale(1.85); opacity: 0; }
+}
+.pin-pulse-ring {
+  animation: pinRipple 2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* 地圖尺寸：桌機版讓整張地圖剛好放進一個螢幕高度，
+   左欄寬度依高度自動計算（地圖長寬比 640:730 ≈ 0.877），其餘寬度全部給右側景點卡 */
+#wa-illustrated-map {
+  width: 100%;
+  height: auto;
+  margin: 0;               /* 貼齊欄位頂端 */
+}
+/* 左欄內容由上往下排（原本 justify-between 會把圖例推到最底） */
+.map-stage > div:first-child {
+  justify-content: flex-start;
+}
+/* 右側照片限制高度，避免卡片比地圖高很多 */
+@media (min-width: 1024px) {
+  #card-photo-wrapper {
+    aspect-ratio: auto;
+    height: clamp(220px, 34vh, 360px);
+  }
+}
+@media (min-width: 1024px) {
+  .map-stage.grid {
+    /* 0.6rem ≈ 導覽列 + 篩選列 + 圖例列；要地圖更大就調小這個數字，更小就調大 */
+    grid-template-columns: clamp(420px, calc((100vh - 9.5rem) * 0.877), 60%) minmax(0, 1fr);
+  }
+}
+
+/* 手機版（< 640px）讓 D 1–D 7 七顆按鈕均分並排顯示 */
+@media (max-width: 639px) {
+  #itinerary-tabs {
+    padding: 0.75rem;
+    gap: 0.25rem;
+  }
+
+  #itinerary-tabs button {
+    flex: 1 1 0%;
+    padding: 0.45rem 0.25rem;
+    font-size: 0.75rem;
+    line-height: 1rem;
+    text-align: center;
+    white-space: nowrap;
+  }
+}

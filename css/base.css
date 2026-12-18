@@ -1,0 +1,34 @@
+body {
+  background-color: #FAF9F6;
+  color: #141413;
+  font-family: 'Plus Jakarta Sans', 'Zen Maru Gothic', sans-serif;
+  letter-spacing: 0.015em;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 旅遊雜誌封面感標題專用字體設定 */
+.font-editorial-display {
+  font-family: 'Fraunces', 'Noto Serif TC', serif;
+  letter-spacing: 0.03em;
+}
+
+/* 休閒圓潤手寫質感標題 */
+.font-leisure-rounded {
+  font-family: 'Plus Jakarta Sans', 'Zen Maru Gothic', sans-serif;
+  letter-spacing: 0.02em;
+}
+
+/* Wandria 細膩點陣網格底紋 */
+.bg-dot-matrix {
+  background-image: radial-gradient(#DCD8CE 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* 隱藏橫向捲軸但保留滑動功能 */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

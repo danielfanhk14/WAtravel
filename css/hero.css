@@ -1,0 +1,86 @@
+/* Hero 區塊高清晰度輪播 (100% 不透明無霧感，微幅緩慢推進增強電影質感) */
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  opacity: 0;
+  transform: scale(1.03);
+  transition: opacity 1.5s ease-in-out, transform 8s ease-out;
+  filter: contrast(1.06) saturate(1.1) brightness(0.95);
+}
+.hero-slide.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* 局部暗角保護層：僅在文字區域提供柔和暗部漸層，讓右側與中央風景保持完全清晰銳利 */
+.hero-clarity-scrim {
+  background:
+    radial-gradient(circle at 75% 42%, rgba(20, 20, 19, 0) 0%, rgba(20, 20, 19, 0.25) 65%, rgba(20, 20, 19, 0.62) 100%),
+    linear-gradient(95deg, rgba(20, 20, 19, 0.72) 0%, rgba(20, 20, 19, 0.42) 45%, rgba(20, 20, 19, 0.04) 82%, rgba(20, 20, 19, 0) 100%);
+}
+@media (max-width: 1023px) {
+  .hero-clarity-scrim {
+    background: linear-gradient(
+      180deg,
+      rgba(20, 20, 19, 0.64) 0%,
+      rgba(20, 20, 19, 0.34) 48%,
+      rgba(20, 20, 19, 0.72) 100%
+    );
+  }
+}
+
+/* 標題字特效：逐行上浮進場 + 暖陽流光漸層 */
+@keyframes titleRevealUp {
+  0% {
+    opacity: 0;
+    transform: translateY(22px);
+    filter: blur(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes solarShimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.hero-title-line-1 {
+  display: inline-block;
+  animation: titleRevealUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) both;
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
+}
+
+.hero-title-line-2 {
+  display: inline-block;
+  animation: titleRevealUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.16s both;
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
+}
+
+.hero-title-highlight {
+  background: linear-gradient(120deg, #FF9E7D 0%, #FFD166 48%, #FF7A59 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: solarShimmer 5s ease-in-out infinite;
+  filter: drop-shadow(0 2px 12px rgba(224, 90, 58, 0.35));
+}
+
+.hero-subtitle-reveal {
+  animation: titleRevealUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) 0.3s both;
+}
